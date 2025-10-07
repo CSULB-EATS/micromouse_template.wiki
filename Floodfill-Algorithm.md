@@ -6,7 +6,7 @@ It calculates distance values (Manhattan distances) across the maze and directs 
 
 ---
 
-## 🧩 Concept  
+## Concept  
 Each cell in the maze is assigned a value equal to its Manhattan distance from the goal.  
 The mouse moves toward the smallest value until it reaches the center.
 
