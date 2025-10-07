@@ -60,20 +60,7 @@ No prior experience is required — just curiosity and a willingness to learn.
 - Write basic firmware (button → LED example)  
 - Build, flash, and debug using CubeIDE  
 
-### 6. Motor PID Control  
-- Use encoder counts for velocity feedback  
-- Implement proportional–derivative (PD) controller  
-- Tune `Kp` and `Kd` to maintain straight-line motion  
-- Learn incremental speed control and error correction  
-
-### 7. IR Code & Navigation  
-- Read four IR sensors using DMA  
-- Avoid wall collisions using thresholds  
-- Implement “dead reckoning” navigation logic  
-  - If no wall ahead → move forward  
-  - If wall ahead → turn right or left  
-
-### 8. Floodfill Algorithm  
+### 6. Floodfill Algorithm  
 - Maze-solving algorithm using Manhattan distance  
 - C implementation with a 2D distance array  
 - Simulate using [Mackorone’s Micromouse Simulator](https://github.com/mackorone/mms)  
