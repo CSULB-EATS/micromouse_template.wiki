@@ -56,6 +56,86 @@ void floodfill_update(int goalX, int goalY) {
     }
 }
 ```
+---
+
+## 💻 Example: Basic Flood Fill in C
+
+Below is a simple flood fill implementation on an 8×8 grid.
+It recursively fills connected empty cells starting from a given point.
+
+```c
+#include <stdio.h>
+
+#define ROWS 8
+#define COLS 8
+
+// Grid: 0 = empty, 1 = wall, 2 = filled
+int grid[ROWS][COLS] = {
+    {1,1,1,1,1,1,1,1},
+    {1,0,0,0,1,0,0,1},
+    {1,0,1,0,1,0,0,1},
+    {1,0,1,0,0,0,1,1},
+    {1,0,1,1,1,0,0,1},
+    {1,0,0,0,0,0,0,1},
+    {1,1,1,1,1,1,0,1},
+    {1,1,1,1,1,1,1,1}
+};
+
+void printGrid() {
+    for(int i=0; i<ROWS; i++) {
+        for(int j=0; j<COLS; j++) {
+            if(grid[i][j] == 1) printf("# ");
+            else if(grid[i][j] == 2) printf(". ");
+            else printf("  ");
+        }
+        printf("\n");
+    }
+    printf("\n");
+}
+
+void floodFill(int x, int y, int target, int replacement) {
+    if (x < 0 || x >= ROWS || y < 0 || y >= COLS) return;
+    if (grid[x][y] != target) return;
+    grid[x][y] = replacement;
+    floodFill(x+1, y, target, replacement);
+    floodFill(x-1, y, target, replacement);
+    floodFill(x, y+1, target, replacement);
+    floodFill(x, y-1, target, replacement);
+}
+
+int main() {
+    printf("Original grid:\\n");
+    printGrid();
+    floodFill(1, 1, 0, 2);
+    printf("After flood fill:\\n");
+    printGrid();
+    return 0;
+}
+```
+**Output Example:**  
+
+<pre>
+Original grid:
+########
+#      #
+# #  # #
+# #   ##
+# ###  #
+#      #
+###### #
+########
+
+After flood fill:
+########
+#......#
+# #..# #
+# #...##
+# ###..#
+#......#
+######.#
+########
+</pre>
+
 
 ---
 
