@@ -1,16 +1,22 @@
 # CSULB Micromouse Wiki
 
-- [Home](README.md)
-- **Modules**
-  - [Power Module](1_PowerModule.md)
-  - [Motors & Encoders](2_MotorsEncoders.md)
-  - [IR Sensors](3_IRSensors.md)
-  - [Microcontroller](4_Microcontroller.md)
-  - [STM32CubeIDE](5_STM32CubeIDE.md)
-  - [Motor PID Control](6_PIDControl.md)
-  - [IR Code & Navigation](7_IRCode.md)
-  - [Floodfill Algorithm](8_Floodfill.md)
-- **Competitions**
-  - [Timeline & Events](9_Competitions.md)
-- **Resources**
-  - [Parts & References](10_Resources.md)
+Welcome to the official **CSULB Micromouse Wiki**, part of the Embedded Applications and Technology Society (EATS) at California State University, Long Beach.  
+Use the navigation panel on the right to browse individual modules and topics.
+
+---
+
+## Pages
+
+- [Home](https://github.com/CSULB-EATS/micromouse_25-26/wiki)
+- [Power Module](https://github.com/CSULB-EATS/micromouse_25-26/wiki/Power-Module)
+- [Motors & Encoders](https://github.com/CSULB-EATS/micromouse_25-26/wiki/Motors-&-Encoders)
+- [IR Sensors Module](https://github.com/CSULB-EATS/micromouse_25-26/wiki/IR-Sensors-Module)
+- [Microcontroller Module](https://github.com/CSULB-EATS/micromouse_25-26/wiki/Microcontroller-Module)
+- [STM32CubeIDE Guide](https://github.com/CSULB-EATS/micromouse_25-26/wiki/STM32CubeIDE-Guide)
+- [Floodfill Algorithm](https://github.com/CSULB-EATS/micromouse_25-26/wiki/Floodfill-Algorithm)
+- [Competitions & Timeline](https://github.com/CSULB-EATS/micromouse_25-26/wiki/Competitions-&-Timeline)
+- [Resources & Parts](https://github.com/CSULB-EATS/micromouse_25-26/wiki/Resources-&-Parts)
+
+---
+
+Each page contains detailed explanations, diagrams, and example code to help you complete every stage of the Micromouse robot — from schematic design to algorithm implementation.
