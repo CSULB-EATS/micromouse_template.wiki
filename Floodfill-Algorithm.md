@@ -12,7 +12,7 @@ The mouse moves toward the smallest value until it reaches the center.
 
 ---
 
-## ⚙️ Algorithm Steps  
+## Algorithm Steps  
 
 1. **Initialize Maze**
    - Set all cells as "unvisited" or "infinite distance".
@@ -34,7 +34,7 @@ The mouse moves toward the smallest value until it reaches the center.
 
 ---
 
-## 💻 Implementation Outline (C Pseudocode)
+## Implementation Outline (C Pseudocode)
 ```c
 void floodfill_update(int goalX, int goalY) {
     reset_maze_distances();
@@ -59,7 +59,7 @@ void floodfill_update(int goalX, int goalY) {
 
 ---
 
-## 🧠 Tips  
+## Tips  
 - Represent maze as two 16×16 grids: one for walls, one for distances.  
 - Use a **queue** (FIFO) for BFS propagation.  
 - Use structs for cell coordinates (`x`, `y`, `value`).  
@@ -68,7 +68,7 @@ void floodfill_update(int goalX, int goalY) {
 
 ---
 
-## 🧩 Simulation  
+## Simulation  
 You can test your algorithm using:  
 👉 [Mackorone’s Micromouse Simulator](https://github.com/mackorone/mms)
 
